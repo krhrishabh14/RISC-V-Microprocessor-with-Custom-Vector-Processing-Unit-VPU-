@@ -1,0 +1,4 @@
+sim/work/
+sim/obj_dir/
+*.vcd
+__pycache__/
